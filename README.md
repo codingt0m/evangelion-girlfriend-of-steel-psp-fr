@@ -6,8 +6,8 @@ Patch de traduction française, non officiel et gratuit, pour *Shinseiki Evangel
 
 | | |
 |---|---|
-| ![Écran titre, menu en français](docs/captures/titre.png) | ![Asuka : « On va tomber malades, non ? »](docs/captures/dialogue-asuka.png) |
-| ![Shinji : « Tu n'as qu'à cuisiner, toi. Des choux marinés, par exemple. »](docs/captures/dialogue-shinji.png) | ![Exploration : Observer, Parler, Se déplacer](docs/captures/exploration.png) |
+| ![Écran titre, menu en français](docs/captures/titre.png) | ![Mana se présente à la classe : « Enchantée. »](docs/captures/mana.png) |
+| ![Shinji à Mana : « Avec toutes ces expériences et ces entraînements, elle est à cran. »](docs/captures/shinji-et-mana.png) | ![Exploration : Observer, Parler, Se déplacer](docs/captures/exploration.png) |
 
 *Captures faites dans PPSSPP. Images du jeu © GAINAX, CYBERFRONT.*
 
