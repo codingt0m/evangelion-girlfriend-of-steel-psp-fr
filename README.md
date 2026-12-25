@@ -4,6 +4,13 @@ Patch de traduction française, non officiel et gratuit, pour *Shinseiki Evangel
 
 **Version 1.0** : tout le jeu est traduit. Il a été testé par extraits dans PPSSPP, pas encore du début à la fin sur console. Si vous voyez un défaut, signalez-le.
 
+| | |
+|---|---|
+| ![Écran titre, menu en français](docs/captures/titre.png) | ![Asuka : « On va tomber malades, non ? »](docs/captures/dialogue-asuka.png) |
+| ![Shinji : « Tu n'as qu'à cuisiner, toi. Des choux marinés, par exemple. »](docs/captures/dialogue-shinji.png) | ![Exploration : Observer, Parler, Se déplacer](docs/captures/exploration.png) |
+
+*Captures faites dans PPSSPP. Images du jeu © GAINAX, CYBERFRONT.*
+
 ## Ce qui est traduit
 - Toutes les répliques, traduites depuis le texte japonais.
 - Les menus, les choix, les cartes, les messages système et le générique.
