@@ -1,0 +1,9 @@
+# Données du jeu et fichiers générés : jamais versionnés
+original/
+travail/
+*.iso
+*.cso
+*.THFS
+*.xdelta
+*.partiel
+__pycache__/
